@@ -18,7 +18,7 @@ export function ThirdSticker() {
                 color="primary"
                 className={classes.typography}
             >
-                {t("Will you call me?")}
+                {t("你会继续跟我玩吗")}
             </Typography>
 
             <div>
@@ -41,5 +41,5 @@ const useStyles = tss.create(({ theme }) => ({
 }));
 
 export const { i18n } = declareComponentKeys<
-    | "Will you call me?"
+    | "你会继续跟我玩吗?"
 >()({ ThirdSticker });
